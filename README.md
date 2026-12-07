@@ -2,7 +2,7 @@
 
 Développeuse web junior en reconversion. Je termine en décembre 2026 une formation intensive de développeuse web full-stack, après plusieurs années dans le commerce.
 
-Je cherche un premier poste, de préférence en front-end, autour de Cognac et Niort ou en télétravail.
+Je cherche un premier poste en développement web, autour de Cognac et Niort ou en télétravail.
 
 ## Ce que j'apprends et utilise
 
