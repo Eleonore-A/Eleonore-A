@@ -18,7 +18,7 @@ J'apprends aussi à travailler avec l'IA et les systèmes agentiques : j'ai util
 
 ## En ce moment
 
-**Sport Club Manager** : application de gestion d'un club de basket, développée en binôme (React et TypeScript côté front, NestJS et Prisma côté back). Le code est hébergé sur le GitLab de la formation, une démo arrivera ici.
+**[Sport Club Manager](https://github.com/Eleonore-A/sport-club-manager)** : application full-stack de gestion d'un club sportif, développée en binôme (React et TypeScript côté front, NestJS, Prisma et MySQL côté back). Le développement se fait sur le GitLab de la formation, le dépôt GitHub en publie la branche `develop`. Une démo en ligne arrivera quand l'API sera prête.
 
 ## À côté
 
